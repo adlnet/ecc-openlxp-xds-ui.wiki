@@ -16,8 +16,8 @@ The current architectural goals are defined by the business objectives. Currentl
 There are 8 main areas of the OpenLXP project:
 * [XIA](Experience-Index-Agent-(XIA)) - where the experiences are indexed by agents.
 * [XIS](Experience-Index-Service-(XIS)) - where the indexed experiences are stored.
-* [XDS-UI](Experience-Discovery-Service-UI-(XDS-UI)) - where the experiences can be discovered by end users.
-* [XDS-Backend](Experience-Discovery-Service-Backend-(XDS-Backend)) - where users can create and manage their own experiences, and search for experiences indexed in the service via a human-facing interface.
+* [XDS-UI](Experience-Discovery-Service-UI-(XDS-UI)) - where users can create and manage their own experiences, and search for experiences indexed in the service via a human-facing interface.
+* [XDS-Backend](Experience-Discovery-Service-Backend-(XDS-Backend)) - where the experiences can be discovered by end users.
 * [XSS](Experience-Schema-Service-(XSS)) - where experience managers can store schemas to link data across the system.
 * [XMS-UI](Experience-Management-Service-UI-(XMS-UI)) - where experience owners and managers can modify or augment a learning metadata record ingested by the Experience Index Service (XIS) via a human-facing interface.
 * [XMS-Backend](Experience-Management-Service-Backend-(XMS-BACKEND)) - where the backend manages courses and catalogs through REST APIs for the management service.
