@@ -104,3 +104,26 @@ NEXT_PUBLIC_XAPI_LRS_SECRET=
 **NEXT_PUBLIC_XAPI_LRS_KEY**: The key for the LRS component
 
 **NEXT_PUBLIC_XAPI_LRS_SECRET**: The secret for the LRS component
+
+
+## Documentation
+
+### Frontend Stack Documentation
+
+[Next.js Documentation can be found here](https://nextjs.org/docs)
+
+[React-Query Documentation can be found here](https://react-query.tanstack.com/overview)
+
+[TailwindCSS Documentation can be found here](https://tailwindcss.com/docs/installation)
+
+[Axios Documentation can be found here](https://axios-http.com/docs/intro)
+
+[HeadlessUi Documentation can be found here](https://headlessui.dev/)
+
+### Dev Tools Documentation
+
+[Eslint Documentation can be found here](https://eslint.org/docs/user-guide/configuring)
+
+[Prettier Documentation can be found here](https://prettier.io/docs/en/install.html)
+
+[Jest Documentation can be found here](https://jestjs.io/docs/en/getting-started)
