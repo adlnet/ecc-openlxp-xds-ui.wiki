@@ -1,10 +1,10 @@
 ## About 
 
-The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (known as XDS Backend), and the User Interface (known as XDS UI).  XDS allows users to search for experiences, collect and share them in Interest Lists, allows admins to highlight specific experiences, and specify what metadata about an experience to display.  
+The Experience Discovery Service (XDS) is the administration and configuration backend to the human-facing XDS application, enabling an Experience Consumer or Experience Facilitator to quickly locate a pertinent learning experience metadata record that has been indexed by the Experience Index Service (XIS). Because the XDS is a separate application, it can be deployed in a separate environment from the XIS. It can even be configured to point to a different XIS and Experience Search engine (XSE) as needed. In addition, multiple XDS applications can be deployed and point to the same XIS, allowing for excellent installation and configuration flexibility.
 
-## [XDS Backend](https://github.com/adlnet/ecc-openlxp-xds)
+## [XDS-Backend](Experience-Discovery-Service-Backend-(XDS-Backend))
+
 ### Installation
-
 
 [VIDEO TUTORIAL: Configuring Python for OpenLXP Discovery Service Backend](videos/186240161-ae51a16b-4d91-4609-a239-06782354a4cf.mp4)
 <video controls src="videos/186240161-ae51a16b-4d91-4609-a239-06782354a4cf.mp4" title="VIDEO TUTORIAL: Configuring Python for OpenLXP Discovery Service Backend"></video>
@@ -99,84 +99,3 @@ The Experience Discovery Service (XDS) is split into 2 parts; the backend APIs (
 
 
 7.  Additional configuration settings for XDS and subcomponents (such as Authentication or Notifications) can be found on in the XDS Backend GitHub repository.
-
-## [XDS UI](https://github.com/adlnet/ecc-openlxp-xds-ui)
-### Installation
-
-1. Clone the project
-
-    ```terminal
-    git clone git clone git@github.com:OpenLXP/openlxp-xds-ui.git
-    ```
-
-2. Install yarn
-
-    This project uses yarn as the package manager. If you already have yarn installed or are using a different package manager feel free to skip this step.
-
-    > Start by installing yarn globally
-
-    ```terminal
-    npm install -g yarn
-    ```
-
-    > Verify yarn was installed
-
-    ```terminal
-    yarn -version
-    ```
-
-3. Install project dependencies
-
-    > Installs all requirements for development
-
-    ```terminal
-    yarn
-    ```
-
-4. Run the project
-
-    > Run the project in development mode
-
-    ```terminal
-    yarn dev
-    ```
-
-5. Run the project in production mode
-
-    > Build the docker image
-
-    ```terminal
-    docker build -t openlxp-xds-ui .
-    ```
-
-    > Run the docker image
-
-    ```terminal
-    docker run -p 3000:3000 openlxp-xds-ui
-    ```
-
-### Configuration
-
-All configuration settings for XDS UI can be edited within an `.env` file
-
-The `.env` file can be found in the root directory of the project folder
-
-> Example `.env` file
-
-```js
-// api gateway
-NEXT_PUBLIC_BACKEND_HOST=
-NEXT_PUBLIC_XAPI_LRS_ENDPOINT=
-NEXT_PUBLIC_XAPI_LRS_KEY=
-NEXT_PUBLIC_XAPI_LRS_SECRET=
-```
-
-**NEXT_PUBLIC_BACKEND_HOST**: The url for the XDS component
-
-> Note: the lrs component is not required for the UI to function.
-
-**NEXT_PUBLIC_XAPI_LRS_ENDPOINT**: The url for the LRS component
-
-**NEXT_PUBLIC_XAPI_LRS_KEY**: The key for the LRS component
-
-**NEXT_PUBLIC_XAPI_LRS_SECRET**: The secret for the LRS component
