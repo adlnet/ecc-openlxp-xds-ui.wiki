@@ -3,6 +3,8 @@ The Experience Management Service UI (XMS-UI) is the human-facing application en
 
 **Note: For this service to work properly you will need the [XMS Backend](https://github.com/adlnet/ecc-openlxp-xms) component to accompany it.**
 
+## [XMS-UI](https://github.com/adlnet/ecc-openlxp-xms-ui)
+
 ## Prerequisites
 ### Install Docker & docker-compose
 #### Windows & MacOS
