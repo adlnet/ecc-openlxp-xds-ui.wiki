@@ -2,7 +2,7 @@
 
 The Experience Discovery Service (XDS) is the administration and configuration backend to the human-facing XDS application, enabling an Experience Consumer or Experience Facilitator to quickly locate a pertinent learning experience metadata record that has been indexed by the Experience Index Service (XIS). Because the XDS is a separate application, it can be deployed in a separate environment from the XIS. It can even be configured to point to a different XIS and Experience Search engine (XSE) as needed. In addition, multiple XDS applications can be deployed and point to the same XIS, allowing for excellent installation and configuration flexibility.
 
-## [XDS-Backend](Experience-Discovery-Service-Backend-(XDS-Backend))
+## [XDS-Backend](https://github.com/adlnet/ecc-openlxp-xds)
 
 ### Installation
 
