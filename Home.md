@@ -77,3 +77,7 @@ The ECC is designed to offer flexibility in connecting to multiple source catalo
 
 **Figure 4 – ECC Infrastructure**
 ![ECC Infrastructure](images/186260444-647d5801-360b-4cc8-91f3-d7a52ddb2c5f.png)
+
+Figma Mockups:
+* [Certification / Credential Management Use-Case - Reusable Figma Design Files](https://www.figma.com/community/file/1618261630880477844)
+* [Onboarding Use-Case - Reusable Figma Design Files](https://www.figma.com/community/file/1618265223330357967)
